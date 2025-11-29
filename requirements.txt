@@ -1,0 +1,5 @@
+Pyrogram
+TgCrypto
+python-dotenv
+# libtorrent is required but often installed via system package or specific wheels
+# pip install lbry-libtorrent  <-- You might try this if system libtorrent is missing
